@@ -195,7 +195,7 @@ Compare multiple BAM files generated from different sequencing runs to assess re
   ```bash
   NanoComp --bam alignment.bam small-test-phased.bam --outdir compare_bams --plot box --names run1 run2
   ```  
-Make sure you downloaded the test data in the [Download test data](Download-test-data) section.  
+Make sure you downloaded the test data in the ***Download-test-data*** at the beginning of this section.  
 
 **Objective**:  
 - You will be able to visualize and interpret differences in read length distribution across sequencing runs.

@@ -9,7 +9,7 @@ This guide describes how to build and configure a portable Linux workstation sui
 
 ### 1.1 Minimum Configuration
 !!! info "IT requirements latest recommendations Nanopore"
-	[https://nanoporetech.com/communitylab-it-requirements](https://nanoporetech.com/communitylab-it-requirements)  
+	[https://nanoporetech.com/community/lab-it-requirements](https://nanoporetech.com/community/lab-it-requirements)
 
 Suitable for training, demonstrations, and small sequencing runs.
 
@@ -290,7 +290,7 @@ Before leaving for the field:
 - [x] Power adapters packed
 - [x] Flow cells checked
 - [x] Basecalling test completed
-- [x] Internet-independent workflows verifiedÒ
+- [x] Internet-independent workflows verified
 
 !!! warning
 	MinKnow software needs an internet connection to be able to funcion. When operating in the field without internet connection, contact Nanopore to accomodate you and help you to setup an off-line version of MinKnow on your portable computer.  

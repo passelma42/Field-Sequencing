@@ -12,7 +12,7 @@ Below you'll find an outline of the data analysis:
 	Make sure you have all necessary software installed as discribed under "System Documentation" and have a working nanopack tool on your system.
 
 ## The data  
-The original data file consists of reads for 27 fungi samples collected from the area around Campus Sterra at UGhent.  
+The original data file consists of reads for 27 fungi samples collected from the area around ***Campus Sterre*** at UGhent.  
 All the QC examples below are taken from this data set.  
 If you want to test the workflow I have provided a toy data set with reads for 3 accessions.  
 You can download the toy-data here:
